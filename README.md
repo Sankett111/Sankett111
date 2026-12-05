@@ -33,14 +33,5 @@ Learning      → System Design & Architecture
 ### 03 / ELSEWHERE
 
 [GitHub](https://github.com/Sankett111)
-
 ---
-
-```text
-BUILD LOG                                      2026
-──────────────────────────────────────────────────
-Status: In progress
-Approach: Learn → Build → Break → Improve
-```
-
 <sub>Nothing is perfect. But you can make it better.</sub>
