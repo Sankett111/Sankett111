@@ -1,12 +1,46 @@
-- 👋 Hi, I’m @Sankett111
-- 👀 I’m interested in learning New-Tech and Coding 
-- 🌱 I’m currently learning Node js and js 
-- 💞️ I’m looking to collaborate on various future projects and soon be Open-Source Contributor
-- 📫 How to reach me through out mail sanketnandurkar007@gmail.com
-- ⚡ Fun fact: java and javascript ain't the samething...
-- ✨ Let's Connect and Collaborate on exciting projects!
+# Sanket
 
-<!---
-Sankett111/Sankett111 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I like understanding how things work, exploring what's beneath the surface, and building things that make sense.
+
+Currently exploring the intersection of systems programming, full-stack development, and artificial intelligence.
+
+---
+
+```text
+CURRENT STATUS
+────────────────────────────────────────
+Building      → Xeni / C++ Vector Database
+Exploring     → AI Engineering & LLM Systems
+Learning      → System Design & Architecture
+```
+
+### 01 / THE WORKBENCH
+
+| Domain | Technologies |
+|:--|:--|
+| Languages | C++, Python, TypeScript, JavaScript |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js |
+| Exploring | LangGraph, RAG, Vector Search |
+
+### 02 / CURRENT CURIOSITIES
+
+- How intelligent systems reason and retrieve information.
+- How databases organize and search high-dimensional data.
+- How to build reliable software from first principles.
+- How developer tools can make engineering better.
+
+### 03 / ELSEWHERE
+
+[GitHub](https://github.com/Sankett111)
+
+---
+
+```text
+BUILD LOG                                      2026
+──────────────────────────────────────────────────
+Status: In progress
+Approach: Learn → Build → Break → Improve
+```
+
+<sub>Nothing is perfect. But you can make it better.</sub>
