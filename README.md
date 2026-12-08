@@ -1,4 +1,4 @@
-# Sanket
+# Sanket Nandurkar
 
 I like understanding how things work, exploring what's beneath the surface, and building things that make sense.
 
